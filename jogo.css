@@ -1,0 +1,135 @@
+/* ---------------------- ESTILO GERAL PIXEL ART ---------------------- */
+
+body {
+    background: #ffe6f2 url('https://i.pinimg.com/736x/41/63/45/4163453c28682a9bace3dab875ac541a.jpg') repeat;
+    font-family: "Verdana", sans-serif;
+    margin: 0;
+    padding: 0;
+    image-rendering: pixelated;
+}
+
+.game-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 25px;
+    background: #fff0fa;
+    border: 4px solid #ff8ac9;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ---------------------- GIF Hamtaro Topo ---------------------- */
+
+.gif-top {
+    position: absolute;
+    top: -40px;
+    left: -40px;
+    width: 120px;
+    image-rendering: pixelated;
+    pointer-events: none;
+}
+
+.gif-top img {
+    width: 120px;
+}
+
+/* ---------------------- GIF Sylveon Lateral ---------------------- */
+
+.gif-side {
+    position: absolute;
+    right: -35px;
+    bottom: -20px;
+    width: 160px;
+    pointer-events: none;
+}
+
+.gif-side img {
+    width: 160px;
+    image-rendering: pixelated;
+}
+
+/* --------------------------- TÍTULOS --------------------------- */
+
+h1 {
+    font-size: 32px;
+    color: #ff5fa6;
+    text-shadow: 2px 2px #ffc7df;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    color: #b54b83;
+    margin-bottom: 20px;
+}
+
+/* ---------------------- INPUT + BOTÕES ---------------------- */
+
+.input-area {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="number"] {
+    padding: 12px;
+    width: 150px;
+    border: 3px solid #ff8ac9;
+    border-radius: 10px;
+    background: #ffe6f2;
+    font-size: 18px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #ffb6df;
+    border: 3px solid #ff8ac9;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+button:hover {
+    background: #ff9ed4;
+}
+
+/* Botão “Jogar Novamente” */
+
+#resetBtn {
+    margin-top: 15px;
+    background: #ff6fbc;
+    color: white;
+}
+
+/* ---------------------- FEEDBACK ---------------------- */
+
+#feedback {
+    font-size: 20px;
+    min-height: 40px;
+    padding: 10px;
+    color: #c7578d;
+    font-weight: bold;
+    text-shadow: 1px 1px #ffd0e5;
+}
+
+/* --------------- CONFETES PERSONALIZADOS PIXEL ART --------------- */
+
+.confete {
+    width: 12px;
+    height: 12px;
+    background: gold;
+    border-radius: 2px;
+    position: absolute;
+    animation: confeteQueda 1s linear forwards;
+    image-rendering: pixelated;
+}
+
+@keyframes confeteQueda {
+    from { transform: translateY(-20px) rotate(0deg); }
+    to   { transform: translateY(40px) rotate(180deg); opacity: 0; }
+}
